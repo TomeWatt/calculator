@@ -11,6 +11,11 @@ The program prints Result: followed by the answer.
 Run: ./run.sh
 Operate as above
 Function can be tested using 6 * 7 = 42.0
+## Running Batch calculation
+Using a list of calculations stored in a .csv file and stored in the data folder:
+Run: python3 batch_runner.py data/datafile.csv results.csv
+Where datafile.csv is the .csv file with calculations stored
+Where results.csv is the .csv file that the results will be written and saved to
 ## How to stop the program
 Stop: ctrl + c
 ## Testing
