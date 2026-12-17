@@ -1,0 +1,14 @@
+.git
+.gitignore
+__pycache__/
+*.pyc
+.env
+keep-demo.log
+Notes.txt
+.venv/
+.pytest_cache/
+working_folder
+SCCM4910_Coursework_Student_Pack/
+README.txt
+EVIDENCE.md
+evidence/
