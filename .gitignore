@@ -7,11 +7,6 @@ Notes.txt
 .pytest_cache/
 working_folder
 SCCM4910_Coursework_Student_Pack/
-data/
-results.csv
-mixed-results.csv
-batch_calculator.py
-batch_runner.py
 README.txt
 EVIDENCE.md
 evidence/
