@@ -7,4 +7,4 @@ COPY data/ .
 COPY results.csv .
 COPY mixed-results.csv .
 CMD ["python", "batch_runner.py", "data/normal.csv", "results.csv"]
-CMD ["python", "batch_runner.py", "data/mixed.csv", "mixed_results.csv"]
+##CMD ["python", "batch_runner.py", "data/mixed.csv", "mixed-results.csv"]
