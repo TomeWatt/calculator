@@ -5,6 +5,6 @@ COPY batch_runner.py .
 COPY batch_calculator.py .
 COPY data/ .
 COPY results.csv .
-COPY mixed_results.csv .
-CMD ["python", "batch_runner.py", "data/normal.csv", results.csv"]
+COPY mixed-results.csv .
+CMD ["python", "batch_runner.py", "data/normal.csv", "results.csv"]
 CMD ["python", "batch_runner.py", "data/mixed.csv", "mixed_results.csv"]
