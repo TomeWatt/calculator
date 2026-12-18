@@ -16,6 +16,12 @@ Using a list of calculations stored in a .csv file and stored in the data folder
 Run: python3 batch_runner.py data/datafile.csv results.csv
 Where datafile.csv is the .csv file with calculations stored
 Where results.csv is the .csv file that the results will be written and saved to
+## Running the program in a container
+Alongside the source code release, a built image can be found. 
+First download it, then load it using the following command in the directory it is stored in:
+podman load -i calculator-cw1.0.tar
+Finally, if it loads successfully, run it with the following command:
+podman run --rm calculator:cw-1.0
 ## How to stop the program
 Stop: ctrl + c
 ## Testing
